@@ -1,115 +1,315 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Syahdan Filsafan — Cloud-Dark</title>
-<meta name="description" content="Syahdan Filsafan (Cloud-Dark) — builder di balik Bionaslab, APIPedia, WAPilot, dan Yukata.">
-<meta property="og:title" content="Syahdan Filsafan — Cloud-Dark">
-<meta property="og:description" content="Builder di balik Bionaslab, APIPedia, WAPilot, dan Yukata.">
+<title>Mas Syahdan Filsafan — Full Stack Developer | Technical Lead | Data & AI Engineer</title>
+<meta name="description" content="Mas Syahdan Filsafan — Full Stack Developer, Technical Lead, and Data & AI Engineer based in Jakarta, Indonesia.">
+<meta property="og:title" content="Mas Syahdan Filsafan — CV">
+<meta property="og:description" content="Full Stack Developer | Technical Lead | Data & AI Engineer">
 <meta property="og:url" content="https://cloud-dark.github.io/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#0b0d12; --panel:#12151c; --line:#232834; --text:#e8eaf0; --muted:#8b93a7;
-    --accent:#7dd3fc; --accent2:#a78bfa;
-  }
+  :root{--text:#1a1d24;--muted:#5b6170;--line:#e3e6ec;--accent:#1f4e8c;--bg:#f4f5f8;--paper:#fff}
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:'Space Grotesk',system-ui,sans-serif;background:var(--bg);color:var(--text);
-    line-height:1.6;min-height:100vh;
-    background-image:radial-gradient(circle at 15% 0%,rgba(125,211,252,.08),transparent 40%),
-                     radial-gradient(circle at 90% 30%,rgba(167,139,250,.07),transparent 40%);
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;font-size:15px}
+  .page{max-width:900px;margin:32px auto;background:var(--paper);padding:56px 60px;box-shadow:0 2px 20px rgba(0,0,0,.06);border-radius:6px}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  header{text-align:center;padding-bottom:22px;border-bottom:2px solid var(--accent)}
+  h1{font-size:2.1rem;font-weight:700;letter-spacing:-.01em}
+  .title{color:var(--accent);font-weight:600;margin-top:4px}
+  .contact{margin-top:10px;color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 10px}
+  .contact span.sep{color:var(--line)}
+  section{margin-top:30px}
+  h2{font-size:.95rem;font-weight:700;letter-spacing:.1em;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:16px}
+  .item{margin-bottom:20px}
+  .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .item h3{font-size:1.02rem;font-weight:600}
+  .org{font-weight:500;color:var(--text)}
+  .meta{color:var(--muted);font-size:.88rem;text-align:right;white-space:nowrap}
+  .sub{color:var(--muted);font-size:.9rem}
+  ul.b{margin:8px 0 0 18px} ul.b li{margin-bottom:5px}
+  p.summary{text-align:justify}
+  .act{margin-top:12px}
+  .act .item{margin-bottom:12px}
+  .pub{margin-bottom:16px}
+  .pub h3{font-size:.98rem;font-weight:600}
+  .pub .authors{font-size:.88rem;color:var(--muted)}
+  .pub .venue{font-size:.86rem;font-style:italic;color:var(--muted)}
+  .pub p{font-size:.92rem;margin-top:3px}
+  .skills{display:grid;grid-template-columns:200px 1fr;gap:8px 18px}
+  .skills dt{font-weight:600}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chips span{background:#eef2f8;color:#23395b;font-size:.82rem;padding:3px 9px;border-radius:4px}
+  .cert{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+  .cert div{border:1px solid var(--line);border-radius:6px;padding:12px 14px}
+  .cert b{display:block} .cert .sub{font-size:.85rem}
+  .orgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+  .orgs div{border-left:3px solid var(--accent);padding:4px 12px}
+  .orgs .sub{font-size:.85rem}
+  .print{position:fixed;right:20px;bottom:20px;background:var(--accent);color:#fff;border:0;padding:10px 16px;border-radius:6px;font:600 .85rem Inter,sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(31,78,140,.3)}
+  @media (max-width:640px){
+    .page{padding:32px 22px;margin:0;border-radius:0}
+    .meta{text-align:left;white-space:normal}
+    .skills{grid-template-columns:1fr}
   }
-  .wrap{max-width:880px;margin:0 auto;padding:72px 24px 48px}
-  .mono{font-family:'JetBrains Mono',monospace}
-  header .tag{color:var(--accent);font-size:.85rem;letter-spacing:.04em}
-  h1{font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.05;margin:14px 0 18px;font-weight:700}
-  h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .lead{color:var(--muted);font-size:1.12rem;max-width:620px}
-  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:500;font-size:.95rem;transition:.2s}
-  .btn.primary{background:var(--text);color:var(--bg)}
-  .btn.primary:hover{background:var(--accent)}
-  .btn.ghost{border:1px solid var(--line);color:var(--text)}
-  .btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
-  section{margin-top:72px}
-  h2{font-size:.85rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;margin-bottom:20px;font-weight:500}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-  .card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;text-decoration:none;color:inherit;transition:.2s;position:relative}
-  .card:hover{border-color:var(--accent);transform:translateY(-2px)}
-  .card .role{font-size:.75rem;color:var(--accent);margin-bottom:8px}
-  .card h3{font-size:1.2rem;margin-bottom:6px}
-  .card p{color:var(--muted);font-size:.93rem}
-  .card .arrow{position:absolute;top:20px;right:20px;color:var(--muted);transition:.2s}
-  .card:hover .arrow{color:var(--accent);transform:translate(2px,-2px)}
-  ul.list{list-style:none;display:grid;gap:10px}
-  ul.list li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;color:var(--muted)}
-  ul.list li b{color:var(--text);font-weight:500}
-  footer{margin-top:80px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-  footer a{color:var(--muted)} footer a:hover{color:var(--accent)}
+  @media print{
+    body{background:#fff;font-size:12px} .page{box-shadow:none;margin:0;padding:0;max-width:none}
+    .print{display:none} .item,.pub{break-inside:avoid}
+  }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="tag mono">~/cloud-dark $ whoami</div>
-    <h1>Syahdan Filsafan<br><span>builds things that ship.</span></h1>
-    <p class="lead">CTO di Bionaslab, CEO di APIPedia, WAPilot, dan Yukata. Ngebangun produk dari API gateway, otomasi WhatsApp, sampai agentic CRM — sambil tetap ngajar dan membina mahasiswa di Universitas Airlangga.</p>
-    <div class="cta">
-      <a class="btn primary" href="https://cvsyahdan.apipedia.id" target="_blank" rel="noopener">Lihat CV →</a>
-      <a class="btn ghost" href="https://github.com/Cloud-Dark" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn ghost" href="mailto:syahdanfilsafan58@gmail.com">Email</a>
-    </div>
-  </header>
+<div class="page">
 
-  <section>
-    <h2>Produk &amp; Perusahaan</h2>
-    <div class="grid">
-      <a class="card" href="https://bionaslab.com" target="_blank" rel="noopener">
-        <span class="arrow">↗</span>
-        <div class="role mono">CTO</div>
-        <h3>Bionaslab</h3>
-        <p>Komunitas sains Biology &amp; Natural Science — playlab, kelas, dan edukasi sains buat anak.</p>
-      </a>
-      <a class="card" href="https://apipedia.id" target="_blank" rel="noopener">
-        <span class="arrow">↗</span>
-        <div class="role mono">CEO</div>
-        <h3>APIPedia</h3>
-        <p>API gateway Indonesia — satu pintu untuk berbagai API lokal, plus kelas dan layanan jasa.</p>
-      </a>
-      <a class="card" href="https://wapilot.id" target="_blank" rel="noopener">
-        <span class="arrow">↗</span>
-        <div class="role mono">CEO</div>
-        <h3>WAPilot</h3>
-        <p>WhatsApp Bridge — Chrome extension yang bikin WhatsApp Web jauh lebih powerful.</p>
-      </a>
-      <a class="card" href="https://yukata.id" target="_blank" rel="noopener">
-        <span class="arrow">↗</span>
-        <div class="role mono">CEO</div>
-        <h3>Yukata</h3>
-        <p>Agentic omnichannel CRM — inbox terpadu dengan AI agent yang ikut kerja.</p>
-      </a>
-    </div>
-  </section>
+<header>
+  <h1>Mas Syahdan Filsafan</h1>
+  <div class="title">Full Stack Developer | Technical Lead | Data &amp; AI Engineer</div>
+  <div class="contact">
+    <a href="tel:+628998937095">+62 899 893 7095</a><span class="sep">|</span>
+    <a href="mailto:syahdanfilsafan58@gmail.com">syahdanfilsafan58@gmail.com</a><span class="sep">|</span>
+    <span>Jakarta, Indonesia</span>
+  </div>
+  <div class="contact">
+    <a href="https://linkedin.com/in/mas-syahdan-filsafan" target="_blank" rel="noopener">linkedin.com/in/mas-syahdan-filsafan</a><span class="sep">|</span>
+    <a href="https://github.com/Cloud-Dark" target="_blank" rel="noopener">github.com/Cloud-Dark</a><span class="sep">|</span>
+    <a href="https://apipedia.id" target="_blank" rel="noopener">apipedia.id</a>
+  </div>
+</header>
 
-  <section>
-    <h2>Lainnya</h2>
-    <ul class="list">
-      <li><b>PASINBIS Unair</b> — membina mahasiswa di bidang bisnis lewat Pusat Akselerasi Inovasi dan Bisnis.</li>
-      <li><b>Bionas Playlab</b> — memimpin program edukasi sains untuk anak SD/SMP.</li>
-      <li><b>Guru Sejarah</b> — karena masa lalu juga perlu di-debug.</li>
+<section>
+  <h2>PROFESSIONAL SUMMARY</h2>
+  <p class="summary">Experienced Full Stack Developer and Technical Lead with a Master's degree in Informatics Engineering from ITS and 8+ years of industry expertise spanning web development, data engineering, system architecture, and artificial intelligence. Currently driving AI transformation as a Technical Lead at PT Transcosmos Indonesia — architecting hybrid on-premise and cloud AI solutions, developing proprietary RAG systems, and leading organization-wide AI adoption through training, seminars, and workshops. Certified Program Analyst and Intermediate IT Auditor with a proven track record of delivering scalable enterprise solutions and emerging technology innovation.</p>
+</section>
+
+<section>
+  <h2>PROFESSIONAL EXPERIENCE</h2>
+
+  <div class="item">
+    <div class="row"><div><h3>Technical Lead - AI Solutions</h3><div class="org">PT Transcosmos Indonesia - IT Solution</div></div>
+    <div class="meta">May 2026 - Present<br>Jakarta, Indonesia</div></div>
+    <ul class="b">
+      <li>Expanded AI implementation scope beyond internal systems, architecting hybrid AI solutions that strategically combine on-premise local models with cloud-based AI services to optimize cost efficiency while maximizing performance and scalability</li>
+      <li>Optimized embedding strategies and RAG pipelines by evaluating and integrating multiple embedding models, fine-tuning retrieval parameters, and implementing advanced chunking techniques to enhance response accuracy and contextual relevance</li>
+      <li>Pioneered AI-generated video content initiatives, integrating generative video models into the production workflow for corporate multimedia needs, including training materials and promotional content</li>
+      <li>Led organization-wide AI transformation programs including internal training, seminars, webinars, and hands-on workshops to drive AI adoption across departments and elevate technical competency organization-wide</li>
+      <li>Architected a cost-aware hybrid AI infrastructure strategy, leveraging local inference for latency-sensitive and high-frequency tasks while utilizing cloud AI for burst and complex workloads, resulting in significant operational cost reduction without compromising output quality</li>
     </ul>
-  </section>
+  </div>
 
-  <footer>
-    <span class="mono">© <span id="y"></span> Syahdan Filsafan</span>
-    <a href="https://github.com/Cloud-Dark/cloud-dark.github.io" target="_blank" rel="noopener">source</a>
-  </footer>
+  <div class="item">
+    <div class="row"><div><h3>AI Engineer &amp; AITI Development Specialist</h3><div class="org">PT Transcosmos Indonesia - IT Corporation</div></div>
+    <div class="meta">January 2025 - May 2026<br>Jakarta, Indonesia</div></div>
+    <ul class="b">
+      <li>Pioneered On-Premise AI Infrastructure: Led the end-to-end design and development of AITI (Artificial Intelligence Transcosmos Indonesia), a proprietary knowledge-based AI Retrieval-Augmented Generation (RAG) system built exclusively for on-premise deployment, ensuring full data sovereignty and security compliance</li>
+      <li>Developed and implemented a novel 7-Method Hybrid Search Engine that strategically combines Vector Embeddings (Ollama) with six traditional/lexical search methods (BM25, Jaro-Winkler, Levenshtein, etc.), proven to handle typos and complex semantic queries with significantly improved retrieval accuracy and system recall</li>
+      <li>Architected the complete data training pipeline including text tokenization, vocabulary building, and 1024-dimensional vector embedding generation, establishing a robust AI development workflow from raw data to production-ready model inference</li>
+      <li>Conducted internal AI training sessions, seminars, and workshops to upskill engineering teams in machine learning, RAG architectures, and prompt engineering, fostering organizational AI literacy and adoption</li>
+      <li>Focused exclusively on on-premise (local) AI deployment strategies to maximize data security while delivering enterprise-grade AI capabilities</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="row"><div><h3>Full Stack System &amp; Development Technical Lead</h3><div class="org">PT Transcosmos Indonesia - IT Corporation</div></div>
+    <div class="meta">March 2023 - January 2025<br>Jakarta, Indonesia</div></div>
+    <ul class="b">
+      <li>Led the full-stack development team in designing, building, and maintaining enterprise-grade web applications using React, TypeScript, Node.js, and cloud infrastructure, ensuring alignment with corporate IT strategy</li>
+      <li>Architected scalable system solutions for internal corporate applications, establishing development standards, code review practices, and CI/CD pipelines to improve team velocity and code quality</li>
+      <li>Collaborated with cross-functional business units to translate operational requirements into technical deliverables, bridging the gap between business objectives and technology execution</li>
+      <li>Managed end-to-end software development lifecycles, from requirement analysis and system design to deployment, monitoring, and continuous improvement</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="row"><div><h3>Founder &amp; Technical Lead</h3><div class="org">API Pedia</div></div>
+    <div class="meta">January 2022 - Present<br>Surabaya, Indonesia</div></div>
+    <ul class="b">
+      <li>Founded API Pedia as an API gateway platform built to serve real-world business needs, growing it from a single-product service into a comprehensive multi-solution communication platform</li>
+      <li>Launched the company's flagship WhatsApp Gateway, initially targeting B2C use cases to enable direct, reliable customer engagement for API Pedia's own customers</li>
+      <li>Led the strategic pivot from B2C to B2B, repositioning the platform to serve enterprise-grade integration requirements and power clients' internal business applications</li>
+      <li>Onboarded and supported major enterprise clients including BIGO, PLN, TikTok, and BCA, among many other large organizations, delivering messaging and communication infrastructure for their internal systems</li>
+      <li>Expanded the product portfolio beyond the core WhatsApp Gateway to include Telegram Gateway, SMS Gateway, OTP solutions, server and deployment engine services, and AI-powered solutions</li>
+      <li>Architected the platform on a Node.js and React technology stack, containerized with Docker and automated through GitHub-based CI/CD pipelines for scalable, reliable delivery</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="row"><div><h3>Data Engineer &amp; GCP Platform Specialist</h3><div class="org">PT EIKON Technology</div></div>
+    <div class="meta">June 2022 - March 2023<br>Jakarta, Indonesia</div></div>
+    <ul class="b">
+      <li>Relocated to Jakarta to deepen Google Cloud Platform expertise, focusing on BigQuery for enterprise data lake architecture, enabling scalable analytics across multi-terabyte datasets</li>
+      <li>Designed and implemented data partitioning and clustering strategies in BigQuery, achieving sub-second query performance on tables exceeding 32 million rows through optimized schema design and materialized views</li>
+      <li>Developed end-to-end data pipelines integrating Cloud Storage, Pub/Sub, Dataflow, and BigQuery to support real-time and batch data processing for enterprise clients</li>
+      <li>Leveraged Vertex AI for machine learning model deployment and Looker Studio for interactive business intelligence dashboards, delivering data-driven insights to stakeholders</li>
+      <li>Conducted comprehensive data optimization initiatives including query performance tuning, cost analysis, and data lifecycle management to maximize GCP resource efficiency</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="row"><div><h3>Full Stack Developer - Google Cloud Solutions</h3><div class="org">PT EIKON Technology</div></div>
+    <div class="meta">January 2022 - June 2022<br>Surabaya, Indonesia</div></div>
+    <ul class="b">
+      <li>Transitioned into full-stack development using Google Cloud Platform, architecting and building cloud-native applications with Cloud Functions, Firestore, and Cloud SQL as the core technology stack</li>
+      <li>Developed scalable backend services and RESTful APIs using Node.js integrated with Google Cloud services, serving both internal operational needs and external client applications</li>
+      <li>Provided enterprise-level training and consulting services, guiding clients through cloud application design, implementation best practices, and migration strategies</li>
+      <li>Collaborated with cross-functional teams to translate business requirements into technical solutions, ensuring seamless integration between frontend interfaces and cloud backend services</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="row"><div><h3>AppSheet Researcher &amp; Application Specialist</h3><div class="org">PT EIKON Technology</div></div>
+    <div class="meta">January 2021 - December 2021<br>Surabaya, Indonesia</div></div>
+    <ul class="b">
+      <li>Specialized as an AppSheet researcher and developer, mastering no-code application development including advanced configurations, workflow automation, and data model design</li>
+      <li>Led AppSheet project implementation for AHM (Astra Honda Motor), a national-scale enterprise, delivering customized mobile applications for operational management and field data collection</li>
+      <li>Engineered seamless integration between AppSheet applications and external systems through API gateways and custom connectors, enabling bi-directional data synchronization with enterprise databases</li>
+      <li>Optimized AppSheet application UI/UX to deliver intuitive, responsive mobile interfaces that improved end-user adoption and operational efficiency across client organizations</li>
+      <li>Developed and maintained internal office applications using AppSheet, streamlining administrative workflows and digitizing manual processes for improved organizational productivity</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="row"><div><h3>Co-Founder &amp; Technical Lead</h3><div class="org">Lokania (Start-up)</div></div>
+    <div class="meta">January 2021 - February 2022<br>Surabaya, Indonesia</div></div>
+    <ul class="b">
+      <li>Led end-to-end product development from concept to deployment, initiating in-depth discussions on application design, user flow architecture, and business process modeling to define a clear product vision and technical roadmap</li>
+      <li>Architected and developed the comprehensive application blueprint, translating business requirements into scalable system design, database schemas, and API specifications before deploying the full stack onto Google Cloud Platform</li>
+      <li>Integrated Google Maps API to power location-based services, enabling real-time discovery and navigation to nearby hotels with precise geolocation data and optimized routing</li>
+      <li>Implemented TriPay payment gateway to handle secure transaction processing, supporting multiple payment methods with robust error handling, receipt generation, and transaction logging</li>
+      <li>Leveraged Google Cloud SQL as the primary relational database, optimizing query performance and ensuring high availability with automated backups and failover mechanisms</li>
+      <li>Architected and deployed a Redis caching layer to significantly reduce database load and API response times, optimizing resource utilization and delivering a seamless user experience even under concurrent access patterns</li>
+      <li>Served as Technical Lead managing a team of 4 developers, overseeing task delegation, code reviews, sprint planning, and mentoring junior team members while actively contributing as the lead full-stack developer driving technical initiatives</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="row"><div><h3>Full Stack Developer &amp; IT Consultant</h3><div class="org">PT Delta Sinergi Prima</div></div>
+    <div class="meta">October 2018 - December 2020<br>Surabaya, Indonesia</div></div>
+    <ul class="b">
+      <li>Started as an intern and advanced to full-stack developer, building internal corporate applications using PHP with the Yii2 Framework (an MVC architecture similar to CodeIgniter) and MySQL for robust relational data management</li>
+      <li>Developed a comprehensive attendance system featuring facial photo capture and GPS geolocation detection, automatically recording precise addresses and latitude-longitude coordinates at each check-in to ensure attendance accuracy and prevent proxy attendance</li>
+      <li>Engineered complete attendance management workflows including clock-in/clock-out with photo validation, absence submission with reason categorization, and automated reporting dashboards for HR and management review</li>
+      <li>Created corporate visual assets and motion graphics using Adobe Illustrator for static designs and After Effects for animation production, delivering professional multimedia content for company branding and presentations</li>
+      <li>Provided IT consulting services for ISO 27001 Information Security Management System implementation across multiple government institutions including Kominfo Sidoarjo, Kominfo Surabaya, and Kominfo Yogyakarta, conducting gap analysis, documentation, and control implementation</li>
+      <li>Supported the Food Security and Extension Agency (Badan Ketahanan Pangan dan Penyuluhan) of Yogyakarta with IT infrastructure development, system deployment, and technical maintenance to enhance their digital operational capabilities</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>EDUCATION</h2>
+  <div class="item">
+    <div class="row"><div><h3>Master of Informatics Engineering</h3><div class="org">Institut Teknologi Sepuluh Nopember (ITS)</div></div>
+    <div class="meta">September 2022 - September 2024<br>Surabaya, Indonesia</div></div>
+    <ul class="b">
+      <li>Developed advanced AI Neural Network model using multi-layer perceptron architecture achieving exceptional 99% accuracy in predictive analytics and machine learning applications</li>
+      <li>Published 5 research papers in prestigious IEEE conferences with focus on machine learning, deep learning, and data engineering</li>
+      <li>Successfully completed comprehensive 2-year program spanning 4 semesters with research emphasis on artificial intelligence and computational sciences</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><div><h3>Bachelor of Information Systems</h3><div class="org">Universitas Nahdlatul Ulama Surabaya</div><div class="sub">Grade: 3.51</div></div>
+    <div class="meta">September 2016 - September 2020<br>Surabaya, Indonesia</div></div>
+    <div class="act">
+      <div class="sub" style="font-weight:600;color:var(--text);margin-bottom:8px">Activities and Societies:</div>
+      <div class="item"><b>Founder &amp; Pioneer</b> <span class="sub">— UKM Cyber UNUSA</span><br>Established and built UKM Cyber UNUSA from the ground up, developing the organization's foundational structure, curriculum, and vision. Educated and mentored early members, providing a strong technical and organizational foundation for the student activity unit focused on cybersecurity and information technology.</div>
+      <div class="item"><b>Documentation &amp; Media Team</b> <span class="sub">— Himpunan Mahasiswa Sistem Informasi UNUSA</span><br>Focused entirely on documentation, including visual documentation, website development and maintenance, and social media account creation and management for the Information Systems Student Association.</div>
+      <div class="item"><b>Technology Research Team</b> <span class="sub">— BEM Faculty of Information Systems Engineering</span><br>Conducted research on emerging technologies applicable to the UNUSA campus, provided security recommendations to the campus IT team regarding vulnerable network infrastructure, delivered solutions for underperforming campus websites, and pioneered the 'UNUSA in Hand' initiative, a Samsung tablet program in partnership with Indosat that consolidated all campus needs into a single managed tablet device.</div>
+      <div class="item"><b>Technical Contributor</b> <span class="sub">— UNUSA in Hand (with Indosat)</span><br>Studied and implemented device enrollment strategies, learning how to remotely control, restrict, and lock devices at an enterprise level to ensure device security and compliance within the campus ecosystem.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>PUBLICATIONS</h2>
+  <p class="sub" style="margin-bottom:14px">IEEE Author Profile: <a href="https://ieeexplore.ieee.org/author/37090064426" target="_blank" rel="noopener">https://ieeexplore.ieee.org/author/37090064426</a> &nbsp;·&nbsp; Publications: 5 &nbsp;·&nbsp; Citations: 2</p>
+  <div class="pub">
+    <h3>Predicting Sugar Import Quantity Using Multi-Layer Perceptron Regressor Method</h3>
+    <div class="authors">Mas Syahdan Filsafan, Riyanarto Sarno, Shintami Chusnul Hidayati, Bernadetta Raras, Agus Tri Haryono</div>
+    <div class="venue">2024 7th International Conference on Informatics and Computational Sciences (ICICoS) • 2024 • IEEE</div>
+    <p>This paper presents a novel approach for predicting the quantity of sugar imports using the MLP Regressor method demonstrating superior performance with key evaluation metrics.</p>
+  </div>
+  <div class="pub">
+    <h3>Ensemble Imputation Method for Forecasting Indonesia Sugar Dataset Using Machine Learning</h3>
+    <div class="authors">Mas Syahdan Filsafan, Riyanarto Sarno, Bernadetta Raras I. R., Agus Tri Haryono</div>
+    <div class="venue">2023 1st International Conference on Advanced Engineering and Technologies (ICONNIC) • 2023 • IEEE • Cited by: 1</div>
+    <p>Imputing missing values in the Indonesian sugar dataset using KNN imputation with multiple machine learning regression models.</p>
+  </div>
+  <div class="pub">
+    <h3>Indonesia White Sugar Supply and Demand Forecast Using Machine Learning</h3>
+    <div class="authors">Bernadetta Raras Indah Rosari, Riyanarto Sarno, Mas Syahdan Filsafan, Agus Tri Haryono</div>
+    <div class="venue">2023 1st International Conference on Advanced Engineering and Technologies (ICONNIC) • 2023 • IEEE</div>
+    <p>Provides the best Machine Learning model to forecast Indonesia's white sugar supply and demand for supply chain efficiency.</p>
+  </div>
+  <div class="pub">
+    <h3>Ransomware Transaction Detection on the Blockchain with the TabNet Model</h3>
+    <div class="authors">Irham Maulani, Muhammad Darmawan Fadilah, Fikris Ramadhani, Muhammad Tiyas Fachreza Akbar, Mas Syahdan Filsafan, Ary Mazharuddin Shiddiqi, Hudan Studiawan, Misbakhul Munir Irfan Subakti</div>
+    <div class="venue">2023 International Conference on Advanced Mechatronics, Intelligent Manufacture and Industrial Automation (ICAMIMIA) • 2023 • IEEE • Cited by: 1</div>
+    <p>Detection method for ransomware transactions on blockchain using TabNet model to distinguish legitimate and ransom transactions.</p>
+  </div>
+  <div class="pub">
+    <h3>A Comparative Study On Image Compression in Cloud Computing</h3>
+    <div class="authors">Tri Yulianto Nugroho, Ahmad Nur Hidayat, Mas Syahdan Filsafan, Yoehan Arif Ardiansyah, Bagus Jati Santoso</div>
+    <div class="venue">2023 10th International Conference on Electrical Engineering, Computer Science and Informatics (EECSI) • 2023 • IEEE</div>
+    <p>Comparative study on image compression techniques in cloud computing for improved storage and accessibility.</p>
+  </div>
+</section>
+
+<section>
+  <h2>TECHNICAL SKILLS</h2>
+  <dl class="skills">
+    <dt>Frontend Development</dt><dd class="chips"><span>React.js</span><span>Next.js</span><span>JavaScript (ES6+)</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span></dd>
+    <dt>Backend Development</dt><dd class="chips"><span>Node.js</span><span>PHP</span><span>Laravel</span><span>CodeIgniter</span><span>Yii2</span><span>Python</span><span>Golang</span></dd>
+    <dt>Database &amp; Cloud</dt><dd class="chips"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Firebase</span><span>Google Cloud Platform</span><span>Redis</span></dd>
+    <dt>AI/ML &amp; LLMs</dt><dd class="chips"><span>Large Language Models (LLM)</span><span>RAG (Retrieval-Augmented Generation)</span><span>TensorFlow</span><span>Ollama</span><span>Machine Learning</span><span>Neural Networks</span><span>Natural Language Processing</span></dd>
+    <dt>Data Engineering &amp; Analytics</dt><dd class="chips"><span>BigQuery</span><span>Vertex AI</span><span>Looker Studio</span><span>Cloud Storage</span><span>Dataflow</span><span>Pub/Sub</span></dd>
+    <dt>RAG</dt><dd class="chips"><span>Retrieval Systems</span></dd>
+    <dt>DevOps &amp; Tools</dt><dd class="chips"><span>Docker</span><span>Git</span><span>REST APIs</span><span>AppSheet</span><span>CI/CD</span></dd>
+    <dt>Design &amp; Creative</dt><dd class="chips"><span>Canva</span><span>PowerPoint</span><span>Paint</span></dd>
+    <dt>Documentation</dt><dd class="chips"><span>Swagger</span><span>Markdown</span><span>Google Docs</span><span>Microsoft Word</span><span>Postman</span></dd>
+    <dt>Soft Skills</dt><dd class="chips"><span>Team Leadership</span><span>Public Speaking</span><span>Project Management</span><span>Technical Writing</span></dd>
+  </dl>
+</section>
+
+<section>
+  <h2>CERTIFICATIONS &amp; ACHIEVEMENTS</h2>
+  <p style="font-weight:600;margin-bottom:10px">Professional Certifications</p>
+  <div class="cert">
+    <div><b>Program Analyst Certification</b><span class="sub">BNSP (Badan Nasional Sertifikasi Profesi)</span><br>Competent in Programming and System Analysis</div>
+    <div><b>Intermediate IT Auditor Certification</b><span class="sub">BNSP (Badan Nasional Sertifikasi Profesi)</span><br>Information Technology Auditing Qualification</div>
+    <div><b>Database Design and Programming</b><span class="sub">Digital Talent Scholarship Kominfo</span><br>Advanced database design and programming concepts</div>
+    <div><b>Foundations: Data, Data, Everywhere</b><span class="sub">Google (Coursera)</span><br>Data analytics fundamentals and best practices</div>
+    <div><b>TOEFL Score: 530</b><span class="sub">ETS</span><br>English proficiency certification</div>
+    <div><b>AR Core Development Training</b><span class="sub">PENS (Politeknik Elektronika Negeri Surabaya)</span><br>Augmented Reality application development</div>
+  </div>
+  <p style="font-weight:600;margin:18px 0 6px">Key Achievements</p>
+  <ul class="b">
+    <li>Winner - Creative Design and PowerPoint Presentation Competition (UKM Cyber UNUSA)</li>
+    <li>Surat Pencatatan Ciptaan - Aplikasi Delta Training (Intellectual Property Registration)</li>
+    <li>Published Research Papers on Machine Learning and Data Engineering</li>
+    <li>Founder of UKM Cyber UNUSA (IT Student Organization)</li>
+  </ul>
+</section>
+
+<section>
+  <h2>PROFESSIONAL ORGANIZATIONS</h2>
+  <div class="orgs">
+    <div><b>Member</b> — Grotch Circle<br><span class="sub">2026 - Present</span></div>
+    <div><b>Member</b> — Build Club Indonesia<br><span class="sub">2026 - Present</span></div>
+    <div><b>Member</b> — Google Developer Club<br><span class="sub">2025 - Present</span></div>
+    <div><b>Member</b> — AI Builders<br><span class="sub">2024 - Present</span></div>
+    <div><b>Member</b> — Surabaya Black Hat<br><span class="sub">2016 - 2023 · Surabaya</span></div>
+    <div><b>Member</b> — Surabaya Hacker Link<br><span class="sub">2016 - 2023 · Surabaya</span></div>
+    <div><b>Founder</b> — UKM Cyber UNUSA<br><span class="sub">2019 - 2020 · Surabaya</span></div>
+    <div><b>Media &amp; Music Production Team</b> — UKM Teater Tower UNUSA<br><span class="sub">2017 - 2020 · Surabaya</span></div>
+    <div><b>Media &amp; Communication Staff</b> — BEM Faculty of Information Systems Engineering<br><span class="sub">2018 - 2019 · Surabaya</span></div>
+    <div><b>Technology Research Staff</b> — HIMA Information Systems<br><span class="sub">2016 - 2017 · Surabaya</span></div>
+  </div>
+</section>
+
 </div>
-<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<button class="print" onclick="window.print()">⬇ Download PDF</button>
 </body>
 </html>

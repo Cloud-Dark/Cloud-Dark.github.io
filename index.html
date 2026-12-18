@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syahdan Filsafan — Cloud-Dark</title>
+<meta name="description" content="Syahdan Filsafan (Cloud-Dark) — builder di balik Bionaslab, APIPedia, WAPilot, dan Yukata.">
+<meta property="og:title" content="Syahdan Filsafan — Cloud-Dark">
+<meta property="og:description" content="Builder di balik Bionaslab, APIPedia, WAPilot, dan Yukata.">
+<meta property="og:url" content="https://cloud-dark.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0d12; --panel:#12151c; --line:#232834; --text:#e8eaf0; --muted:#8b93a7;
+    --accent:#7dd3fc; --accent2:#a78bfa;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Space Grotesk',system-ui,sans-serif;background:var(--bg);color:var(--text);
+    line-height:1.6;min-height:100vh;
+    background-image:radial-gradient(circle at 15% 0%,rgba(125,211,252,.08),transparent 40%),
+                     radial-gradient(circle at 90% 30%,rgba(167,139,250,.07),transparent 40%);
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:72px 24px 48px}
+  .mono{font-family:'JetBrains Mono',monospace}
+  header .tag{color:var(--accent);font-size:.85rem;letter-spacing:.04em}
+  h1{font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.05;margin:14px 0 18px;font-weight:700}
+  h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:var(--muted);font-size:1.12rem;max-width:620px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:500;font-size:.95rem;transition:.2s}
+  .btn.primary{background:var(--text);color:var(--bg)}
+  .btn.primary:hover{background:var(--accent)}
+  .btn.ghost{border:1px solid var(--line);color:var(--text)}
+  .btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+  section{margin-top:72px}
+  h2{font-size:.85rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;margin-bottom:20px;font-weight:500}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;text-decoration:none;color:inherit;transition:.2s;position:relative}
+  .card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .card .role{font-size:.75rem;color:var(--accent);margin-bottom:8px}
+  .card h3{font-size:1.2rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.93rem}
+  .card .arrow{position:absolute;top:20px;right:20px;color:var(--muted);transition:.2s}
+  .card:hover .arrow{color:var(--accent);transform:translate(2px,-2px)}
+  ul.list{list-style:none;display:grid;gap:10px}
+  ul.list li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;color:var(--muted)}
+  ul.list li b{color:var(--text);font-weight:500}
+  footer{margin-top:80px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  footer a{color:var(--muted)} footer a:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="tag mono">~/cloud-dark $ whoami</div>
+    <h1>Syahdan Filsafan<br><span>builds things that ship.</span></h1>
+    <p class="lead">CTO di Bionaslab, CEO di APIPedia, WAPilot, dan Yukata. Ngebangun produk dari API gateway, otomasi WhatsApp, sampai agentic CRM — sambil tetap ngajar dan membina mahasiswa di Universitas Airlangga.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://cvsyahdan.apipedia.id" target="_blank" rel="noopener">Lihat CV →</a>
+      <a class="btn ghost" href="https://github.com/Cloud-Dark" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="mailto:syahdanfilsafan58@gmail.com">Email</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Produk &amp; Perusahaan</h2>
+    <div class="grid">
+      <a class="card" href="https://bionaslab.com" target="_blank" rel="noopener">
+        <span class="arrow">↗</span>
+        <div class="role mono">CTO</div>
+        <h3>Bionaslab</h3>
+        <p>Komunitas sains Biology &amp; Natural Science — playlab, kelas, dan edukasi sains buat anak.</p>
+      </a>
+      <a class="card" href="https://apipedia.id" target="_blank" rel="noopener">
+        <span class="arrow">↗</span>
+        <div class="role mono">CEO</div>
+        <h3>APIPedia</h3>
+        <p>API gateway Indonesia — satu pintu untuk berbagai API lokal, plus kelas dan layanan jasa.</p>
+      </a>
+      <a class="card" href="https://wapilot.id" target="_blank" rel="noopener">
+        <span class="arrow">↗</span>
+        <div class="role mono">CEO</div>
+        <h3>WAPilot</h3>
+        <p>WhatsApp Bridge — Chrome extension yang bikin WhatsApp Web jauh lebih powerful.</p>
+      </a>
+      <a class="card" href="https://yukata.id" target="_blank" rel="noopener">
+        <span class="arrow">↗</span>
+        <div class="role mono">CEO</div>
+        <h3>Yukata</h3>
+        <p>Agentic omnichannel CRM — inbox terpadu dengan AI agent yang ikut kerja.</p>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Lainnya</h2>
+    <ul class="list">
+      <li><b>PASINBIS Unair</b> — membina mahasiswa di bidang bisnis lewat Pusat Akselerasi Inovasi dan Bisnis.</li>
+      <li><b>Bionas Playlab</b> — memimpin program edukasi sains untuk anak SD/SMP.</li>
+      <li><b>Guru Sejarah</b> — karena masa lalu juga perlu di-debug.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span class="mono">© <span id="y"></span> Syahdan Filsafan</span>
+    <a href="https://github.com/Cloud-Dark/cloud-dark.github.io" target="_blank" rel="noopener">source</a>
+  </footer>
+</div>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
